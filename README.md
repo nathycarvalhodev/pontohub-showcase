@@ -34,15 +34,17 @@
 1. [O que é o PontoHub](#-o-que-é-o-pontohub)
 2. [Para quem ele foi feito](#-para-quem-ele-foi-feito)
 3. [O problema que ele resolve](#-o-problema-que-ele-resolve)
-4. [Mapa das áreas](#️-mapa-das-áreas)
-5. [Funcionalidades detalhadas por área](#-funcionalidades-detalhadas-por-área)
-6. [Fluxos passo a passo](#-fluxos-passo-a-passo)
-7. [Stack e tecnologias](#-stack-e-tecnologias)
-8. [Arquitetura em linguagem simples](#️-arquitetura-em-linguagem-simples)
-9. [Meu papel no projeto](#-meu-papel-no-projeto)
-10. [Como testar](#-como-testar)
-11. [Observações honestas](#-observações-honestas)
-12. [Sobre mim](#-sobre-mim)
+4. [Galeria de telas](#-galeria-de-telas)
+5. [Mapa das áreas](#️-mapa-das-áreas)
+6. [Funcionalidades detalhadas por área](#-funcionalidades-detalhadas-por-área)
+7. [Fluxos passo a passo](#-fluxos-passo-a-passo)
+8. [Resultados e impacto](#-resultados-e-impacto)
+9. [Stack e tecnologias](#-stack-e-tecnologias)
+10. [Arquitetura em linguagem simples](#️-arquitetura-em-linguagem-simples)
+11. [Meu papel no projeto](#-meu-papel-no-projeto)
+12. [Como testar](#-como-testar)
+13. [Observações honestas](#-observações-honestas)
+14. [Sobre mim](#-sobre-mim)
 
 ---
 
@@ -84,6 +86,34 @@ Antes de um sistema assim, o dia a dia costuma ser mais ou menos este:
 - ❌ A diretoria pergunta "como estamos?" e cada área responde uma coisa diferente.
 
 O PontoHub resolve isso colocando **uma fonte única de verdade**. Todo mundo olha para os mesmos dados, cada mudança fica registrada com data e responsável, e as automações cuidam dos avisos que antes dependiam de alguém lembrar de avisar.
+
+## 📸 Galeria de telas
+
+Antes de entrar nos detalhes, veja o sistema funcionando. Todas as telas abaixo usam **dados de exemplo**, criados só para a demonstração. Nenhum dado real de cliente aparece aqui.
+
+### 🏠 Dashboard: o resumo do dia em uma tela só
+
+![Dashboard do PontoHub com demandas, projetos ativos, leads, pipeline, alertas de prazos e atalhos rápidos](print.png)
+
+*Legenda: ao entrar, a pessoa já enxerga suas demandas pendentes, os projetos ativos, os leads em andamento e o valor do pipeline comercial. Do lado direito, os alertas mostram o que está atrasado e pede atenção primeiro. Embaixo ficam os atalhos para criar demanda, lead, projeto ou evento sem caçar menu. É a tela que responde "o que eu preciso fazer hoje?" logo de manhã.*
+
+Repare que o menu da esquerda já conta a história do sistema: geral, executivo e estratégico, comercial e as outras áreas da empresa, tudo no mesmo lugar.
+
+### ✅ Demandas: nenhuma tarefa fica perdida
+
+![Gestão de Demandas do PontoHub em quadro kanban, com colunas de parada, backlog, a fazer, em progresso e em revisão](demandas.png)
+
+*Legenda: cada demanda é um cartão com projeto ligado, prazo e responsável. Os cartões andam pelas colunas do kanban, de "A Fazer" até "Em Revisão", e dá para trocar para a visão em lista quando a pessoa prefere enxergar tudo de uma vez. No topo ficam a busca, os filtros, o alerta de alta prioridade, as atrasadas e os botões de aviso por WhatsApp e de revisão de duplicadas.*
+
+É aqui que o trabalho do dia a dia ganha dono e prazo. Se algo trava, a demanda vai para a coluna de parada com o motivo registrado, em vez de sumir numa conversa.
+
+### 📁 Projetos: cada entrega com fase, progresso e prazo
+
+![Tela de Projetos do PontoHub com cartões de projetos de exemplo, status, prioridade, barra de progresso, prazo e gestor responsável](projetos.png)
+
+*Legenda: cada projeto vira um cartão com cliente, status, prioridade, barra de progresso, período, dias restantes e gestor responsável. As abas do topo separam projetos, fases ativas, QA, solicitações, plataformas, documentos e cancelados. A busca e os filtros por fase ajudam a achar qualquer entrega com rapidez, mesmo com muitos projetos rodando ao mesmo tempo.*
+
+Juntando as três telas, dá para ver a lógica do PontoHub: o dashboard mostra o panorama, os projetos mostram as entregas e as demandas mostram o trabalho de cada pessoa. Nas próximas seções eu explico cada área com calma.
 
 ## 🗺️ Mapa das áreas
 
@@ -283,6 +313,22 @@ IA aqui não é enfeite. Ela trabalha dentro do fluxo real da empresa.
 4. No comercial, a IA ajuda no **diagnóstico do cliente** e no relatório de soluções.
 5. No marketing, a IA apoia **roteiro, pitch, social e design**.
 6. A pessoa sempre revisa antes de usar. A IA acelera, quem decide é gente.
+
+## 🌟 Resultados e impacto
+
+Eu não vou inventar um número bonito para esta seção. O impacto do PontoHub aparece no jeito de trabalhar da empresa, e é isso que dá para afirmar com honestidade:
+
+| Antes, com tudo espalhado | Com o PontoHub |
+|---|---|
+| A demanda era pedida no WhatsApp ou no corredor e se perdia | ✅ **A demanda não se perde.** Ela nasce como cartão com responsável, prazo, prioridade e projeto ligado, anda pelo kanban e avisa quem pediu quando é concluída |
+| Projeto numa planilha, cliente num caderno, proposta no e-mail e cobrança em outra planilha | ✅ **Projeto, cliente, comercial e financeiro moram no mesmo lugar.** O lead vira proposta, a proposta vira contrato, o contrato vira projeto e as parcelas aparecem no financeiro, sem redigitar a mesma informação em cada área |
+| Cada área respondia "como estamos?" com uma versão diferente da verdade | ✅ **Todo mundo olha para os mesmos dados.** Dashboard, alertas de prazo e relatórios executivos mostram a mesma operação para o time, para os gestores e para a diretoria |
+| Avisos e lembretes dependiam de alguém lembrar de avisar | ✅ **As automações trabalham na operação.** Fluxos no N8N e avisos por WhatsApp e pela central de notificações chamam a pessoa certa na hora certa, quando uma demanda é concluída, um contrato é solicitado ou um evento se aproxima |
+| Texto, documento e diagnóstico eram feitos do zero, toda vez | ✅ **A IA trabalha dentro do fluxo real.** Editor de IA, análise de documentos e de vídeo, biblioteca de prompts, diagnóstico do cliente e apoio em roteiro, pitch, social e design aceleram o trabalho, com a pessoa sempre revisando antes de usar |
+
+Na prática, o resultado é uma operação que se enxerga: o comercial sabe o que vendeu, o time técnico sabe o que precisa entregar, o financeiro sabe o que entra e o que sai, o jurídico sabe o que falta assinar e a diretoria decide olhando para o mesmo painel que todo mundo usa. Menos retrabalho, menos informação perdida e menos dependência da memória de uma pessoa só.
+
+> 💡 Se você quiser conferir esse impacto com os próprios olhos, abra a [demonstração](#-como-testar) e passe pelo dashboard, pelas demandas e pelos projetos. O que está descrito aqui é o que você vai ver clicando.
 
 ## 🧰 Stack e tecnologias
 

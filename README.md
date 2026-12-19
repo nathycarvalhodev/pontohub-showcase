@@ -2,6 +2,9 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:7c3aed&height=220&section=header&text=PontoHub&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Gest%C3%A3o%20completa%20de%20projetos%2C%20clientes%20e%20opera%C3%A7%C3%A3o%20com%20automa%C3%A7%C3%A3o%20e%20IA&descAlignY=58&descSize=17" width="100%" alt="PontoHub" />
 
+![Print do sistema](print.png)
+
+
 <br />
 
 **Um sistema só para cuidar da empresa inteira: do primeiro contato com o cliente até a entrega, o financeiro, o jurídico e o time.**

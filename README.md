@@ -52,7 +52,7 @@
 
 ## 🎯 O que é o PontoHub
 
-Oi! Eu sou a Nathália Carvalho, desenvolvedora fullstack júnior, e este é o PontoHub, o sistema que eu construí e evoluí liderando a equipe de automação e IA na Territorialize, entre agosto de 2025 e maio de 2026.
+Oi! Eu sou a Nathália Carvalho, engenheira de software e desenvolvedora fullstack júnior, e este é o PontoHub, o sistema que eu construí e evoluí liderando a equipe de automação e IA na Territorialize, entre agosto de 2025 e maio de 2026.
 
 Pensa numa empresa que vende projetos de tecnologia e automação para vários clientes ao mesmo tempo. Ela precisa vender, montar proposta, assinar contrato, tocar o projeto, cobrar, pagar o time, cuidar do jurídico e ainda não perder nenhum prazo. Normalmente isso fica espalhado em planilha, WhatsApp, e-mail, bloco de notas e na cabeça das pessoas.
 
@@ -388,7 +388,7 @@ Pensa no PontoHub como uma casa bem organizada:
 
 ## 👩‍💻 Meu papel no projeto
 
-Eu sou desenvolvedora fullstack júnior e, na Territorialize, de agosto de 2025 a maio de 2026, eu **liderei a equipe júnior de automação e IA**. No PontoHub, meu trabalho foi:
+Eu sou engenheira de software e desenvolvedora fullstack júnior e, na Territorialize, de agosto de 2025 a maio de 2026, eu **liderei a equipe júnior de automação e IA**. No PontoHub, meu trabalho foi:
 
 - 🧭 Levantar com cada área o que precisava sair da planilha e entrar no sistema.
 - 🎨 Construir e evoluir telas em React e TypeScript, do dashboard ao funil comercial.

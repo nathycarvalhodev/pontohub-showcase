@@ -52,7 +52,7 @@
 
 ## 🎯 What PontoHub is
 
-Hi! I am Nathália Carvalho, a junior fullstack developer, and this is PontoHub, the system I built and evolved while leading the automation and AI team at Territorialize, between August 2025 and May 2026.
+Hi! I am Nathália Carvalho, a software engineer and junior fullstack developer, and this is PontoHub, the system I built and evolved while leading the automation and AI team at Territorialize, between August 2025 and May 2026.
 
 Think of a company that sells technology and automation projects to several clients at the same time. It needs to sell, put together proposals, sign contracts, run projects, charge clients, pay the team, take care of legal matters and still not miss any deadline. Usually all of this is scattered across spreadsheets, WhatsApp, e-mail, notepads and people's heads.
 
@@ -388,7 +388,7 @@ Think of PontoHub as a well organized house:
 
 ## 👩‍💻 My role in the project
 
-I am a junior fullstack developer and, at Territorialize, from August 2025 to May 2026, I **led the junior automation and AI team**. On PontoHub, my work was:
+I am a software engineer and junior fullstack developer and, at Territorialize, from August 2025 to May 2026, I **led the junior automation and AI team**. On PontoHub, my work was:
 
 - 🧭 Finding out with each area what needed to leave the spreadsheet and enter the system.
 - 🎨 Building and evolving screens in React and TypeScript, from the dashboard to the sales funnel.
